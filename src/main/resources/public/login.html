@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Administrator sign in for CampusPulse.">
+  <title>Sign in — CampusPulse</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/login.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <a class="brand login-brand" href="/login.html" aria-label="CampusPulse">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42" fill="none"><path d="M5 22h7l4-11 7 21 5-14 3 4h6" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="21" r="18" stroke="currentColor" stroke-width="1.5" opacity=".34"/></svg>
+      </span>
+      <span>campus<span class="brand-light">pulse</span><small>YOUR CAMPUS, IN RHYTHM</small></span>
+    </a>
+    <div class="login-eyebrow">CAMPUS ADMINISTRATION</div>
+    <h1>Welcome back.</h1>
+    <p class="login-description">Sign in to pick up where your campus left off.</p>
+    <form id="loginForm" class="login-form">
+      <label class="form-field" for="loginUsername">Administrator username
+        <input id="loginUsername" name="username" type="text" autocomplete="username" maxlength="80" required autofocus>
+      </label>
+      <label class="form-field" for="loginPassword">Password
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="loginError" class="login-error" role="status" aria-live="polite" hidden></p>
+      <button id="loginButton" class="button button-primary login-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+    </form>
+    <p class="login-footnote"><span class="login-lock" aria-hidden="true">▣</span> Private administrator access · Sessions expire after 8 hours</p>
+  </main>
+</body>
+</html>
