@@ -1,0 +1,6 @@
+/target/
+/data/
+/.tools/
+/.m2/
+/dependency-reduced-pom.xml
+.env
